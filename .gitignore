@@ -1,0 +1,20 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+coverage
+*.log
+
+# IDE
+.idea/
+.trae/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Compiled vite config (source is vite.config.ts)
+vite.config.d.ts
+vite.config.js

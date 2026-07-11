@@ -1,0 +1,150 @@
+import type { Category, CategoryId } from '../types';
+
+// V2 15 个大品类（开发文档 4.3）。
+// flow 决定订单状态机；productType 决定 AI 上下文与业务类型。
+
+export const categories: Category[] = [
+  {
+    id: 'takeout',
+    name: '外卖餐饮',
+    icon: '🍱',
+    slogan: '想吃点什么',
+    description: '奶茶、轻食、正餐、夜宵，30 分钟左右送达。',
+    flow: 'takeout',
+    productType: 'takeout',
+  },
+  {
+    id: 'phone-digital',
+    name: '手机数码',
+    icon: '📱',
+    slogan: '数码焕新',
+    description: '智能手机、平板、配件，次日达。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'computer-office',
+    name: '电脑办公',
+    icon: '💻',
+    slogan: '效率升级',
+    description: '笔记本、显示器、键鼠外设。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'home-appliance',
+    name: '家电家居',
+    icon: '🛋️',
+    slogan: '居家好物',
+    description: '小家电、家居用品、厨具。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'fashion',
+    name: '服饰鞋包',
+    icon: '👕',
+    slogan: '换季焕新',
+    description: '男装、女装、鞋靴、箱包。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'beauty-care',
+    name: '美妆个护',
+    icon: '💄',
+    slogan: '精致生活',
+    description: '护肤、彩妆、个护清洁。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'food-drink',
+    name: '食品饮料',
+    icon: '🥤',
+    slogan: '囤点零食',
+    description: '零食、饮料、粮油调味。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'sports-outdoor',
+    name: '运动户外',
+    icon: '⚽',
+    slogan: '动起来',
+    description: '运动装备、户外用品、骑行。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'books-stationery',
+    name: '图书文具',
+    icon: '📚',
+    slogan: '静下心来',
+    description: '图书、文具、办公纸品。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'pet-life',
+    name: '宠物生活',
+    icon: '🐾',
+    slogan: '毛孩子专享',
+    description: '宠物主粮、用品、玩具。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'mom-baby-toy',
+    name: '母婴玩具',
+    icon: '🧸',
+    slogan: '宝宝专享',
+    description: '母婴用品、纸尿裤、玩具。',
+    flow: 'express',
+    productType: 'physical',
+  },
+  {
+    id: 'local-service',
+    name: '本地生活',
+    icon: '💪',
+    slogan: '想开始改变',
+    description: '健身卡、体验课、本地服务。',
+    flow: 'service',
+    productType: 'local_service',
+  },
+  {
+    id: 'membership',
+    name: '会员订阅',
+    icon: '🎬',
+    slogan: '想开个会员',
+    description: '视频会员、音乐会员、云盘会员。',
+    flow: 'service',
+    productType: 'membership',
+  },
+  {
+    id: 'travel-entertainment',
+    name: '旅行娱乐',
+    icon: '✈️',
+    slogan: '出去走走',
+    description: '景点门票、酒店、演出。',
+    flow: 'service',
+    productType: 'travel',
+  },
+  {
+    id: 'desk-toy',
+    name: '桌搭潮玩',
+    icon: '🎮',
+    slogan: '桌面美化',
+    description: '桌搭、手办、潮玩、键帽。',
+    flow: 'express',
+    productType: 'physical',
+  },
+];
+
+export function getCategory(id: string): Category | undefined {
+  return categories.find((c) => c.id === id);
+}
+
+export const CATEGORY_MAP: Record<CategoryId, Category> = Object.fromEntries(
+  categories.map((c) => [c.id, c]),
+) as Record<CategoryId, Category>;

@@ -1,0 +1,1180 @@
+/* ===== 按钮 ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+  white-space: nowrap;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn--primary {
+  background: var(--primary);
+  color: #fff;
+}
+.btn--secondary {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--text-sub);
+  border: 1px solid var(--border-strong);
+}
+.btn--danger {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.btn--sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+.btn--lg {
+  padding: 13px 22px;
+  font-size: 15px;
+}
+.btn--block {
+  width: 100%;
+  padding: 13px 22px;
+  font-size: 15px;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.15s ease;
+}
+.icon-btn:active {
+  background: var(--border);
+}
+
+/* ===== 徽章 / 标签 ===== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.badge--default {
+  background: #f3f4f6;
+  color: var(--text-sub);
+}
+.badge--primary {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+.badge--success {
+  background: #d1fae5;
+  color: #047857;
+}
+.badge--info {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.badge--warning {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  margin-right: 6px;
+}
+.tag--soft {
+  background: #f3f4f6;
+  color: var(--text-sub);
+}
+
+/* ===== 页面头部 ===== */
+.page-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(8px + var(--safe-top)) 16px 8px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.page-header__back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--text-main);
+  flex-shrink: 0;
+}
+.page-header__back:active {
+  background: var(--border);
+}
+.page-header__title {
+  flex: 1;
+  min-width: 0;
+}
+.page-header__title h1 {
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.page-header__subtitle {
+  font-size: 12px;
+  color: var(--text-sub);
+}
+.page-header__right {
+  flex-shrink: 0;
+}
+
+/* ===== 底部导航 ===== */
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  height: calc(var(--bottom-nav-height) + var(--safe-bottom));
+  padding-bottom: var(--safe-bottom);
+  z-index: 20;
+}
+.bottom-nav__tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+/* ===== 渐变封面文字 ===== */
+.gradient-cover--label {
+  display: flex;
+  align-items: flex-end;
+}
+.gradient-cover__text {
+  position: relative;
+  z-index: 1;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== 频道网格 ===== */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.category-grid__item {
+  background: var(--card);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform 0.1s ease;
+}
+.category-grid__item:active {
+  transform: scale(0.98);
+}
+.category-grid__icon {
+  font-size: 28px;
+}
+.category-grid__name {
+  font-size: 16px;
+  font-weight: 700;
+}
+.category-grid__slogan {
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+/* ===== 店铺卡片 ===== */
+.store-card {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  transition: transform 0.1s ease;
+}
+.store-card:active {
+  transform: scale(0.99);
+}
+.store-card .gradient-cover {
+  border-radius: 0;
+}
+.store-card__body {
+  padding: 12px 14px 14px;
+}
+.store-card__name {
+  font-size: 16px;
+  font-weight: 700;
+}
+.store-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  font-size: 12px;
+}
+.store-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+.store-card__time {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--text-sub);
+}
+.store-card__ann {
+  margin-top: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.store-card__tags {
+  margin-top: 8px;
+}
+
+/* ===== 商品卡片（网格） ===== */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  transition: transform 0.1s ease;
+}
+.product-card:active {
+  transform: scale(0.99);
+}
+.product-card .gradient-cover {
+  border-radius: 0;
+}
+.product-card__body {
+  padding: 10px 12px 12px;
+}
+.product-card__name {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.product-card__desc {
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.4;
+  min-height: 34px;
+}
+.product-card__bottom {
+  margin-top: 8px;
+}
+
+/* ===== 商品行（列表） ===== */
+.product-row {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: var(--card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.1s ease;
+}
+.product-row:active {
+  transform: scale(0.99);
+}
+.product-row .gradient-cover {
+  width: 84px;
+  flex-shrink: 0;
+}
+.product-row__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.product-row__name {
+  font-size: 15px;
+  font-weight: 600;
+}
+.product-row__desc {
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.4;
+}
+.product-row__tags {
+  margin: 6px 0;
+}
+.product-row__body .price {
+  margin-top: auto;
+}
+
+/* ===== 规格选择 ===== */
+.product-specs__group {
+  margin-bottom: 16px;
+}
+.product-specs__title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.product-specs__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: var(--text-main);
+  font-size: 13px;
+  transition: all 0.12s ease;
+}
+.chip--active {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* ===== 购物车行 ===== */
+.cart-row {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+.cart-row .gradient-cover {
+  width: 72px;
+  flex-shrink: 0;
+}
+.cart-row__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.cart-row__name {
+  font-size: 15px;
+  font-weight: 600;
+}
+.cart-row__spec {
+  margin-top: 2px;
+}
+.cart-row__body .price {
+  margin-top: auto;
+}
+.cart-row__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg);
+  border-radius: 999px;
+  padding: 4px 6px;
+}
+.qty__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+.qty__num {
+  min-width: 16px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* ===== 下单提示 ===== */
+.checkout-notice {
+  background: var(--primary-light);
+  border: 1px solid var(--primary-soft);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+.checkout-notice__title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 4px;
+}
+.checkout-notice__text {
+  font-size: 13px;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* ===== 时间线 ===== */
+.timeline {
+  position: relative;
+  padding-left: 4px;
+}
+.timeline__item {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  padding-bottom: 18px;
+}
+.timeline__item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 22px;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-strong);
+}
+.timeline__item.is-done::before {
+  background: var(--success);
+}
+.timeline__dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+.timeline__dot-inner {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-strong);
+}
+.timeline__item.is-done .timeline__dot {
+  background: var(--success);
+  border-color: var(--success);
+}
+.timeline__item.is-active .timeline__dot {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+.timeline__item.is-active .timeline__dot-inner {
+  background: var(--primary);
+}
+.timeline__label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.timeline__item.is-active .timeline__label {
+  color: var(--primary-dark);
+}
+.timeline__item.is-done .timeline__label {
+  color: var(--text-sub);
+}
+.timeline__time {
+  margin-top: 2px;
+}
+
+/* ===== Agent 消息流（订单页内联） ===== */
+.agent-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.agent-msg {
+  display: flex;
+  gap: 8px;
+}
+.agent-msg--system {
+  justify-content: center;
+}
+.agent-msg--system .agent-msg__bubble {
+  background: transparent;
+  padding: 0;
+}
+.agent-msg--system .agent-msg__bubble .agent-msg__head {
+  display: none;
+}
+.agent-msg--system .agent-msg__text {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+.agent-msg__avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.agent-msg__bubble {
+  flex: 1;
+  min-width: 0;
+}
+.agent-msg__head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.agent-msg__role {
+  font-size: 12px;
+  font-weight: 600;
+}
+.agent-msg__text {
+  margin-top: 2px;
+  background: var(--card);
+  padding: 8px 12px;
+  border-radius: 4px 12px 12px 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: var(--shadow-sm);
+  display: inline-block;
+}
+
+/* ===== 聊天抽屉 ===== */
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.drawer {
+  width: 100%;
+  max-width: 430px;
+  height: 78vh;
+  background: var(--bg);
+  border-radius: 20px 20px 0 0;
+  display: flex;
+  flex-direction: column;
+  animation: drawer-up 0.22s ease;
+  padding-bottom: var(--safe-bottom);
+}
+@keyframes drawer-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--card);
+  border-radius: 20px 20px 0 0;
+  border-bottom: 1px solid var(--border);
+}
+.drawer__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.drawer__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+.drawer__role {
+  font-size: 15px;
+  font-weight: 700;
+}
+.drawer__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.drawer__footer {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+}
+.drawer__input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 10px 16px;
+  outline: none;
+}
+.drawer__input:focus {
+  border-color: var(--primary);
+}
+.drawer__send {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.drawer__send:disabled {
+  background: var(--border-strong);
+}
+
+/* 聊天气泡 */
+.chat-bubble {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  max-width: 88%;
+}
+.chat-bubble--user {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+.chat-bubble__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.chat-bubble__head {
+  margin-bottom: 2px;
+}
+.chat-bubble--agent .chat-bubble__text {
+  background: var(--card);
+  padding: 9px 13px;
+  border-radius: 4px 14px 14px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: var(--shadow-sm);
+}
+.chat-bubble--user .chat-bubble__text {
+  background: var(--primary);
+  color: #fff;
+  padding: 9px 13px;
+  border-radius: 14px 4px 14px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.chat-bubble__text--loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-sub);
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===== 订单摘要卡 ===== */
+.order-summary__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.order-summary__store {
+  font-size: 15px;
+  font-weight: 700;
+}
+.order-summary__items {
+  margin-top: 10px;
+}
+.order-summary__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  gap: 8px;
+}
+.order-summary__name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+}
+.order-summary__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+.order-summary__total .price {
+  font-size: 16px;
+}
+
+/* ===== 表单 ===== */
+.field {
+  margin-bottom: 14px;
+}
+.field__label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+.field__input,
+.field__textarea,
+.field__select {
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  outline: none;
+  font-size: 14px;
+}
+.field__input:focus,
+.field__textarea:focus,
+.field__select:focus {
+  border-color: var(--primary);
+}
+.field__textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+.field__hint {
+  font-size: 12px;
+  color: var(--text-sub);
+  margin-top: 4px;
+}
+
+/* 通用工具 */
+.row {
+  display: flex;
+  gap: 12px;
+}
+.row > * {
+  flex: 1;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.gap-sm {
+  gap: 8px;
+}
+.mt {
+  margin-top: 16px;
+}
+.mt-sm {
+  margin-top: 8px;
+}
+.mb {
+  margin-bottom: 16px;
+}
+.text-center {
+  text-align: center;
+}
+.sticky-bottom {
+  position: sticky;
+  bottom: 0;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  padding: 12px 16px calc(12px + var(--safe-bottom));
+  z-index: 15;
+}
+
+/* ===== V2 商品图组件 ===== */
+.product-image {
+  width: 100%;
+  background: var(--bg);
+}
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.product-card .product-image,
+.product-row .product-image {
+  border-radius: 0;
+}
+.product-row .product-image {
+  width: 84px;
+  flex-shrink: 0;
+}
+
+/* V2 商品卡片扩展字段 */
+.product-card__sub {
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.product-card__meta,
+.product-row__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.product-card__rating,
+.product-row__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--warning);
+  font-size: 12px;
+  font-weight: 600;
+}
+.product-card__bottom,
+.product-row__bottom {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+.product-card__coupon,
+.product-row__coupon {
+  font-size: 11px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.product-card__footer,
+.product-row__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+.product-card__delivery,
+.product-row__delivery {
+  color: var(--primary-dark);
+  font-size: 11px;
+}
+.product-card__tags,
+.product-row__tags {
+  margin-top: 6px;
+}
+.product-row__sub {
+  margin-top: 4px;
+}
+
+/* ===== V2 店铺卡片头图（渐变） ===== */
+.store-card__cover {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+.store-card__cover-label {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+.store-card__delivery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 6px;
+}
+.store-card__coupons {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.store-card--mini {
+  display: block;
+}
+
+/* ===== V2 规格选择扩展（priceDelta / disabled） ===== */
+.chip__delta {
+  margin-left: 4px;
+  font-size: 11px;
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+.chip--disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+/* ===== V2 底部导航扩展（5 tab + badge） ===== */
+.bottom-nav__tab-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+}
+.bottom-nav__badge {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 10px;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+/* ===== V2 活动 Banner ===== */
+.promo-banner {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 0 8px;
+  scroll-snap-type: x mandatory;
+}
+.promo-banner__item {
+  flex-shrink: 0;
+  width: 260px;
+  height: 96px;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-snap-align: start;
+  box-shadow: var(--shadow-sm);
+}
+.promo-banner__title {
+  font-size: 17px;
+  font-weight: 700;
+}
+.promo-banner__sub {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* ===== V2 优惠券横条 ===== */
+.coupon-bar {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0 8px;
+}
+.coupon-bar__item {
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--primary-light), #ffe);
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  text-align: center;
+  min-width: 84px;
+}
+.coupon-bar__text {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+.coupon-bar__scope {
+  display: block;
+  font-size: 10px;
+  color: var(--text-sub);
+  margin-top: 2px;
+}
+
+/* ===== V2 商品瀑布流 ===== */
+.product-waterfall {
+  column-count: 2;
+  column-gap: 8px;
+}
+.product-waterfall__item {
+  break-inside: avoid;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* ===== V2 模拟地图 ===== */
+.simulated-map {
+  background: var(--map-bg);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin: 12px 0;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+.simulated-map--service {
+  text-align: center;
+  padding: 20px 12px;
+}
+.simulated-map__svg {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  background: #fff;
+  display: block;
+}
+.simulated-map__info {
+  margin-top: 10px;
+}
+.simulated-map__eta {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+.simulated-map--service .simulated-map__eta {
+  font-size: 16px;
+}
+
+/* ===== V2 Powered by TRAE ===== */
+.powered-by-trae {
+  font-size: 11px;
+  color: var(--trae-color);
+  text-align: right;
+  margin-top: 8px;
+  opacity: 0.85;
+  letter-spacing: 0.3px;
+}
+
+/* ===== V2 设置页测试按钮 ===== */
+.settings-test-btn {
+  margin-top: 8px;
+}
+.settings-test-result {
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+.settings-test-result--ok {
+  background: #ecfdf5;
+  color: #059669;
+}
+.settings-test-result--fail {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+/* ===== 骨架占位（Skeleton） ===== */
+.skeleton {
+  display: inline-block;
+  background: linear-gradient(90deg, #f0f0f2 25%, #e4e4e7 37%, #f0f0f2 63%);
+  background-size: 400% 100%;
+  animation: skeleton-shimmer 1.4s ease infinite;
+  vertical-align: middle;
+}
+.skeleton--circle {
+  border-radius: 50%;
+}
+@keyframes skeleton-shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+/* ===== 通用微交互（真实感重构） ===== */
+.card {
+  transition: box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.product-card:hover,
+.product-row:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+.btn:not(:disabled):active,
+.button:not(:disabled):active {
+  transform: scale(0.97);
+}
+.icon-btn:active {
+  transform: scale(0.92);
+}
+
+/* 模拟地图骑手平滑滑动：marker 用 inline style.transform，CSS transition 生效 */
+.map-marker {
+  transition: transform 1.5s var(--ease-out);
+}
+
+/* ===== Phase 5 · 价格强调（商品卡片） ===== */
+.product-card__bottom .price,
+.product-row__bottom .price {
+  font-size: 16px;
+}
+
