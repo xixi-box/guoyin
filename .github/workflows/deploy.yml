@@ -1,16 +1,9 @@
 name: Build and Deploy Guoyin Mall
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
-    inputs:
-      target_env:
-        description: 'Target Deployment Environment'
-        required: true
-        default: 'aliyun'
-        type: choice
-        options:
-          - aliyun
-          - wsl
 
 env:
   PROJECT_NAME: guoyin-mall
@@ -64,12 +57,12 @@ jobs:
           cache-to: type=gha,mode=max
 
   # ==========================================
-  # Stage 2: Deploy
+  # Stage 2: Deploy (Aliyun Self-hosted Runner)
   # ==========================================
   deploy:
-    name: Deploy to ${{ github.event.inputs.target_env || 'aliyun' }}
+    name: Deploy to Aliyun
     needs: build-and-push
-    runs-on: [self-hosted, "${{ github.event.inputs.target_env || 'aliyun' }}"]
+    runs-on: [self-hosted, aliyun]
     env:
       VERSION: ${{ needs.build-and-push.outputs.VERSION }}
 
@@ -128,5 +121,5 @@ jobs:
           docker image prune -f
 
           echo "============================================================"
-          echo "Deployment Completed! Target: ${{ github.event.inputs.target_env || 'aliyun' }} | Version: $VERSION | Port: 10000"
+          echo "Deployment Completed! Target: aliyun | Version: $VERSION | Port: 10000"
           echo "============================================================"
